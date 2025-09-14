@@ -6,7 +6,7 @@ A powerful, automated tool built with Python and Streamlit to extract comprehens
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![Selenium](https://img.shields.io/badge/Selenium-4.15.2-green)
 
-## 🚀 Features
+##  Features
 
 *   **Comprehensive Data Extraction:** Retrieves channel name, description, subscriber count, total videos, total views, join date, and country.
 *   **Contact Discovery:** Automatically finds and extracts email addresses from the channel description.
@@ -17,7 +17,7 @@ A powerful, automated tool built with Python and Streamlit to extract comprehens
 *   **Multiple Export Formats:** Download the scraped data as either an Excel (`.xlsx`) or CSV (`.csv`) file.
 *   **Headless & Efficient:** Runs in the background without a graphical interface, ideal for server environments.
 
-## 📊 Data Points Captured
+##  Data Points Captured
 
 | Category | Data Extracted |
 | :--- | :--- |
@@ -68,7 +68,7 @@ A powerful, automated tool built with Python and Streamlit to extract comprehens
     lxml==4.9.3
     ```
 
-## 🚦 Usage
+##  Usage
 
 1.  **Run the Streamlit Application**
     ```bash
@@ -86,7 +86,7 @@ A powerful, automated tool built with Python and Streamlit to extract comprehens
 
 6.  Once the scraping is complete, review the data displayed on the screen and click the **download button** to save the file.
 
-## ⚙️ How It Works
+##  How It Works
 
 The scraper uses a multi-layered approach:
 
@@ -101,11 +101,11 @@ The scraper uses a multi-layered approach:
 5.  **Export:** The DataFrame is seamlessly exported to the user's chosen format.
 
 
-## 📜 License
+##  License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 This tool is developed for educational and research purposes. The developers are not responsible for how users utilize this tool. Users are responsible for ensuring their compliance with YouTube's Terms of Service and any applicable laws regarding web scraping and data collection.
 
